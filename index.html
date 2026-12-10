@@ -52,6 +52,12 @@ details.fd summary:hover{color:var(--naranja2)}
 footer{background:var(--azul);color:#fff;text-align:center;padding:1.5rem 1rem;margin-top:2rem}
 footer p{margin:0}
 
+.parrilla h3{font-size:1.3rem;color:var(--azul);margin:1.5rem 0 .5rem}
+.parrilla ul{list-style:none;padding:0;margin:0}
+.parrilla li{padding:.6rem 0;border-bottom:1px solid #dfe4ef}
+.parrilla li:last-child{border-bottom:0}
+.parrilla .hora{display:block;font-weight:700;color:var(--naranja2)}
+
 @media (prefers-reduced-motion:no-preference){
   .card{transition:box-shadow .2s ease}
   .card:hover{box-shadow:0 8px 26px rgba(11,61,145,.18)}
@@ -97,6 +103,16 @@ footer p{margin:0}
 </form>
 </details>
 <a class="btn" href="https://jcbroadcast.org:8000/regionlatina">Abrir la transmisión de Región Latina directamente</a>
+</section>
+<section class="card parrilla" aria-labelledby="parrilla">
+<h2 id="parrilla"><span class="icono" aria-hidden="true">📅</span>Parrilla de programación</h2>
+<p>Estamos armando la parrilla de Región Latina. En cuanto la emisora confirme los horarios, la publicamos aquí: cada día con su hora, el nombre del programa y quién lo conduce.</p>
+<!-- Plantilla para cuando lleguen los datos reales. Un bloque por día, de lunes a domingo:
+     <h3>Lunes</h3>
+     <ul>
+       <li><span class="hora">6:00 a. m.</span>Nombre del programa, con Nombre del locutor</li>
+     </ul>
+     Sin días ni horas vacías: si un día no tiene programación, ese día no se pone. -->
 </section>
 <section class="card" aria-labelledby="enlaces">
 <h2 id="enlaces"><span class="icono" aria-hidden="true">📻</span>Enlaces de escucha</h2>
